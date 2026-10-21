@@ -1,0 +1,687 @@
+======================================================================
+PROBLEM SET 6 — OUTPUT.TXT
+Student: Nurbek Abildaev | Group: CSAI-24-1 | Course: Python
+======================================================================
+
+--- Problem 1: Sorted unique sender account names (From:) ---
+antranig
+cwen
+david.horwitz
+gopal.ramasammycook
+gsilver
+louis
+ray
+rjlowe
+stephen.marquard
+wagnermr
+zqian
+
+--- Problem 2: Sorted unique revisions (Details:) ---
+39742
+39743
+39744
+39745
+39746
+39749
+39750
+39751
+39752
+39753
+39754
+39755
+39756
+39757
+39758
+39759
+39760
+39761
+39762
+39763
+39764
+39765
+39766
+39769
+39770
+39771
+39772
+
+--- Problem 3: Email count and number of lines in each email ---
+Total emails: 27
+Lines per email (including trailing blank lines): [65, 65, 64, 68, 73, 79, 79, 79, 66, 66, 65, 66, 69, 65, 77, 74, 86, 69, 78, 86, 64, 65, 65, 64, 65, 75, 73]
+Lines per email (excluding trailing blank lines): [62, 62, 61, 65, 70, 76, 76, 76, 63, 63, 62, 63, 66, 62, 74, 71, 83, 66, 75, 83, 61, 62, 62, 61, 62, 72, 72]
+
+--- Problem 4: Sorted unique sender domain names (From:) ---
+caret.cam.ac.uk
+gmail.com
+iupui.edu
+media.berkeley.edu
+uct.ac.za
+umich.edu
+
+--- Problem 5: Sorted unique confidence scores (X-DSPAM-Confidence:) ---
+0.6178
+0.6526
+0.6528
+0.6932
+0.6948
+0.6956
+0.6959
+0.6961
+0.7002
+0.7554
+0.7556
+0.7558
+0.7559
+0.7565
+0.7601
+0.7605
+0.7606
+0.7615
+0.7626
+0.8475
+0.8509
+0.9846
+0.9907
+
+--- Problem 6: Log message line counts and extracted log lines per email ---
+Log line counts per email (content lines only): [1, 1, 1, 1, 5, 1, 11, 11, 3, 3, 1, 3, 4, 1, 1, 1, 13, 1, 9, 13, 1, 1, 1, 1, 1, 9, 9]
+Log line counts per email (all lines between markers): [3, 3, 3, 3, 12, 3, 17, 17, 5, 5, 3, 5, 6, 3, 3, 3, 18, 3, 16, 18, 3, 3, 3, 3, 3, 14, 14]
+Email 1 (1 lines): SAK-12501 merge to 2-5-x: r39622, r39624:5, r39632:3 (resolve conflict from differing linebreaks for r39622)
+Email 2 (1 lines): BSP-1415 New (Guest) user Notification
+Email 3 (1 lines): merge fix to SAK-9996 into 2-5-x branch: svn merge -r 39687:39688 https://source.sakaiproject.org/svn/site-manage/trunk/
+Email 4 (1 lines): SAK-12180 - Fixed errors with grading helper
+Email 5 (5 lines): merge fix to SAK-10788 into site-manage 2.4.x branch: / Sakai Source Repository  	#38024  	Wed Nov 07 14:54:46 MST 2007  	zqian@umich.edu  	 Fix to SAK-10788: If a provided id in a couse site is fake or doesn't provide any user information, Site Info appears to be like project site with empty participant list / Watch for enrollments object being null and concatenate provider ids when there are more than one. / Files Changed / MODIFY /site-manage/trunk/site-manage-tool/tool/src/java/org/sakaiproject/site/tool/SiteAction.java 
+Email 6 (1 lines): SAK-12180 - New helper tool to grade an assignment
+Email 7 (11 lines): unmerge Xingtang's checkin for SAK-12488. / svn merge -r39558:39557 https://source.sakaiproject.org/svn/msgcntr/trunk / U    messageforums-app/src/java/org/sakaiproject/tool/messageforums/PrivateMessagesTool.java / U    messageforums-app/src/java/org/sakaiproject/tool/messageforums/ui/PrivateMessageDecoratedBean.java / svn log -r 39558 / ------------------------------------------------------------------------ / r39558 | hu2@iupui.edu | 2007-12-20 15:25:38 -0500 (Thu, 20 Dec 2007) | 3 lines / SAK-12488 / when send a message to yourself. click reply to all, cc row should be null. / http://jira.sakaiproject.org/jira/browse/SAK-12488 / ------------------------------------------------------------------------
+Email 8 (11 lines): unmerge Xingtang's check in for SAK-12484. / svn merge -r39571:39570 https://source.sakaiproject.org/svn/msgcntr/trunk / U    messageforums-api/src/bundle/org/sakaiproject/api/app/messagecenter/bundle/Messages.properties / U    messageforums-app/src/java/org/sakaiproject/tool/messageforums/PrivateMessagesTool.java / svn log -r 39571 / ------------------------------------------------------------------------ / r39571 | hu2@iupui.edu | 2007-12-20 21:26:28 -0500 (Thu, 20 Dec 2007) | 3 lines / SAK-12484 / reply all cc list should not include the current user name. / http://jira.sakaiproject.org/jira/browse/SAK-12484 / ------------------------------------------------------------------------
+Email 9 (3 lines): SAK-12596 / http://bugs.sakaiproject.org/jira/browse/SAK-12596 / - left moot (unused) entries commented for now
+Email 10 (3 lines): SAK-12595 / http://bugs.sakaiproject.org/jira/browse/SAK-12595 / - left moot (unused) entries commented for now
+Email 11 (1 lines): fix to SAK-10911: Refactor use of site.upd, site.upd.site.mbrship and site.upd.grp.mbrship permissions
+Email 12 (3 lines): SAK-12592 / http://bugs.sakaiproject.org/jira/browse/SAK-12592 / - left moot (unused) entries commented for now
+Email 13 (4 lines): SAK-12175 / http://bugs.sakaiproject.org/jira/browse/SAK-12175 / Create methods required for gb integration with the Assignment2 tool / getGradeDefinitionForStudentForItem
+Email 14 (1 lines): fix to SAK-12604:Don't show groups/sections filter if the site doesn't have any
+Email 15 (1 lines): Temporary commit of incomplete work on JAR caching
+Email 16 (1 lines): SAK-12065 Gopal - Samigo Group Release. SubmissionStatus/TotalScores/Questions View filter.
+Email 17 (13 lines): svn log -r39753 https://source.sakaiproject.org/svn/polls/trunk / ------------------------------------------------------------------------ / r39753 | david.horwitz@uct.ac.za | 2008-01-04 13:05:51 +0200 (Fri, 04 Jan 2008) | 1 line / SAK-12228 implmented workaround sugested by AB - needs to be tested against a trunk build / ------------------------------------------------------------------------ / dhorwitz@david-horwitz-6:~/branchManagemnt/sakai_2-5-x> svn merge -c39753 https://source.sakaiproject.org/svn/polls/trunk polls/ / U    polls/.classpath / A    polls/tool/src/java/org/sakaiproject/poll/tool/evolvers / A    polls/tool/src/java/org/sakaiproject/poll/tool/evolvers/SakaiFCKTextEvolver.java / C    polls/tool/src/webapp/WEB-INF/requestContext.xml / U    polls/tool/pom.xml / dhorwitz@david-horwitz-6:~/branchManagemnt/sakai_2-5-x> svn resolved polls/tool/src/webapp/WEB-INF/requestContext.xml / Resolved conflicted state of 'polls/tool/src/webapp/WEB-INF/requestContext.xml
+Email 18 (1 lines): SAK-12228 implmented workaround sugested by AB - needs to be tested against a trunk build
+Email 19 (9 lines): svn log -r39641 https://source.sakaiproject.org/svn/podcasts/trunk / ------------------------------------------------------------------------ / r39641 | josrodri@iupui.edu | 2007-12-28 23:44:24 +0200 (Fri, 28 Dec 2007) | 1 line / SAK-9882: refactored podMain.jsp the right way (at least much closer to) / ------------------------------------------------------------------------ / dhorwitz@david-horwitz-6:~/branchManagemnt/sakai_2-5-x> svn merge  -c39641 https://source.sakaiproject.org/svn/podcasts/trunk podcasts/ / C    podcasts/podcasts-app/src/webapp/podcasts/podMain.jsp / U    podcasts/podcasts-app/src/webapp/css/podcaster.css / conflict merged manualy
+Email 20 (13 lines): svn log -r39146 https://source.sakaiproject.org/svn/podcasts/trunk / ------------------------------------------------------------------------ / r39146 | josrodri@iupui.edu | 2007-12-12 21:40:33 +0200 (Wed, 12 Dec 2007) | 1 line / SAK-9882: refactored the other pages as well to take advantage of proper jsp components as well as validation cleanup. / ------------------------------------------------------------------------ / dhorwitz@david-horwitz-6:~/branchManagemnt/sakai_2-5-x> svn merge -c39146 https://source.sakaiproject.org/svn/podcasts/trunk podcasts/ / D    podcasts/podcasts-app/src/webapp/podcasts/podPermissions.jsp / U    podcasts/podcasts-app/src/webapp/podcasts/podDelete.jsp / U    podcasts/podcasts-app/src/webapp/podcasts/podMain.jsp / U    podcasts/podcasts-app/src/webapp/podcasts/podNoResource.jsp / U    podcasts/podcasts-app/src/webapp/podcasts/podOptions.jsp / D    podcasts/podcasts-app/src/webapp/images/rss-feed-icon.png / U    podcasts/podcasts-app/src/webapp/css/podcaster.css
+Email 21 (1 lines): SAK-6216 merge event change from SAK-11169 (r39033) to synchronize branch with 2-5-x (for convenience for UCT local build)
+Email 22 (1 lines): BSP-1420 Update text to clarify "Re-Use Materials..." option in WS Setup
+Email 23 (1 lines): BSP-1421 Add text to clarify "Duplicate Site" option in Site Info
+Email 24 (1 lines): SAK-12602 Fix logic when a user has multiple roles in a section
+Email 25 (1 lines): update external for GB.
+Email 26 (9 lines): svn merge -c 39403 https://source.sakaiproject.org/svn/gradebook/trunk / U    app/ui/src/java/org/sakaiproject/tool/gradebook/ui/RosterBean.java / svn log -r 39403 https://source.sakaiproject.org/svn/gradebook/trunk / ------------------------------------------------------------------------ / r39403 | wagnermr@iupui.edu | 2007-12-17 17:11:08 -0500 (Mon, 17 Dec 2007) | 3 lines / SAK-12504 / http://jira.sakaiproject.org/jira/browse/SAK-12504 / Viewing "All Grades" page as a TA with grader permissions causes stack trace / ------------------------------------------------------------------------
+Email 27 (9 lines): svn merge -c 35014 https://source.sakaiproject.org/svn/gradebook/trunk / U    app/ui/src/java/org/sakaiproject/tool/gradebook/ui/RosterBean.java / svn log -r 35014 https://source.sakaiproject.org/svn/gradebook/trunk / ------------------------------------------------------------------------ / r35014 | wagnermr@iupui.edu | 2007-09-12 16:17:59 -0400 (Wed, 12 Sep 2007) | 3 lines / SAK-11458 / http://bugs.sakaiproject.org/jira/browse/SAK-11458 / Course grade does not appear on "All Grades" page if no categories in gb / ------------------------------------------------------------------------
+
+--- Problem 7: Sorted unique sent dates (Date:) ---
+Jan 3, 2008
+Jan 4, 2008
+Jan 5, 2008
+
+--- Problem 8: Sorted unique ESMTP IDs ---
+07969BB706
+0A6ED42DFC
+0BC8D7225E
+1CACC42D0C
+1CD0C42E42
+1FBB042B30
+254CC8CDEE
+2AB513C2FD
+2D1B9BB492
+2E7043DFA2
+33C7856DC0
+3535542B69
+3C0261D617
+43C4242B55
+4AE03BB552
+4BA2F42F57
+5296342D3C
+57770BB477
+5B396236B9
+5F919BC2F2
+62AA4BAE46
+6497FBA906
+6A39594CD2
+6C69423767
+6C929BA656
+784A476D7B
+7D13042F71
+88598BA5B6
+8889842C49
+8C13342C92
+8D13DBB001
+905D53C2FD
+90636418A8
+933E3BAC17
+98D04BAD43
+99715BAE7D
+9D005B9D06
+9F89542DD0
+A215243002
+A55D242F57
+AB4D042F4D
+AC2F6236B9
+B3E6742F4A
+BD02DBAC64
+C48CDBB490
+C596A3DFA2
+C7251BAD44
+CC710ADC79
+CEFA037ACE
+D430B42E42
+DEC65ADC79
+E40FABAE5B
+E6CC4B9F8A
+EF439B98CE
+m03LMFtT005150
+m03LNlf0002115
+m03LRUk4005179
+m03LT6uw027749
+m03LX3Vb005193
+m03LYdY1029538
+m03M5EQa005275
+m03M6xaq014868
+m03MGhrs005294
+m03MIMXY027729
+m040NpgM005475
+m040pJHB027171
+m0495sZs006422
+m0497WAN027902
+m049W3fl006495
+m049Xge3031803
+m049lU3P006519
+m049n60G017588
+m04B6lWM006679
+m04B8Qw9001368
+m04C0gnm006795
+m04C2VN7026678
+m04E3pQS006928
+m04E5U3C029277
+m04F21hn007033
+m04F4Dci015108
+m04FFv85007052
+m04FHgfs011536
+m04Fb6nh007094
+m04Fcfjm012313
+m04G8dXN007186
+m04G9Eqg007199
+m04GA5LR007211
+m04GAL9k010604
+m04GB1Wt007223
+m04GB3Vg011502
+m04GBqqv025330
+m04GCaHB030887
+m04GX6Y3007294
+m04GZ6lt020480
+m04GZQ7W007315
+m04GbT9x022078
+m04JmeV9007707
+m04JoHJi019755
+m04K1cXv007740
+m04K3HGF006563
+m04KieqE007883
+m04KkNbx032077
+m04L927E007925
+m04LAcZw014275
+m04N8vHG008127
+m04NAbGa029441
+m05ECJVp010329
+m05EEFR1013674
+
+--- Problem 9: Sorted unique IP addresses (Received:) ---
+127.0.0.1
+134.68.220.122
+141.211.14.25
+141.211.14.34
+141.211.14.36
+141.211.14.39
+141.211.14.43
+141.211.14.46
+141.211.14.58
+141.211.14.72
+141.211.14.76
+141.211.14.79
+141.211.14.83
+141.211.14.84
+141.211.14.90
+141.211.14.91
+141.211.14.92
+141.211.14.93
+141.211.14.97
+141.211.14.98
+141.211.93.141
+141.211.93.142
+141.211.93.143
+141.211.93.144
+141.211.93.145
+141.211.93.149
+141.211.93.151
+141.211.93.152
+141.211.93.153
+194.35.219.182
+194.35.219.184
+
+--- Problem 10: Number of lines containing 'gradebook' per email ---
+Counts per email: [0, 0, 0, 6, 0, 16, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5, 5]
+[sakai] svn commit: r39769 - in gradebook/trunk/app/ui/src: java/org/sakaiproject/tool/gradebook/ui/helpers/beans java/org/sakaiproject/tool/gradebook/ui/helpers/producers webapp/WEB-INF webapp/WEB-INF/bundle
+gradebook/trunk/app/ui/src/java/org/sakaiproject/tool/gradebook/ui/helpers/beans/AssignmentGradeRecordBean.java
+gradebook/trunk/app/ui/src/java/org/sakaiproject/tool/gradebook/ui/helpers/producers/GradeGradebookItemProducer.java
+gradebook/trunk/app/ui/src/webapp/WEB-INF/applicationContext.xml
+gradebook/trunk/app/ui/src/webapp/WEB-INF/bundle/messages.properties
+gradebook/trunk/app/ui/src/webapp/WEB-INF/requestContext.xml
+[sakai] svn commit: r39765 - in gradebook/trunk/app: business/src/java/org/sakaiproject/tool/gradebook/business business/src/java/org/sakaiproject/tool/gradebook/business/impl ui ui/src/java/org/sakaiproject/tool/gradebook/ui/helpers/beans ui/src/java/org/sakaiproject/tool/gradebook/ui/helpers/entity ui/src/java/org/sakaiproject/tool/gradebook/ui/helpers/params ui/src/java/org/sakaiproject/tool/gradebook/ui/helpers/producers ui/src/webapp/WEB-INF ui/src/webapp/WEB-INF/bundle ui/src/webapp/content/templates
+gradebook/trunk/app/ui/src/java/org/sakaiproject/tool/gradebook/ui/helpers/beans/AssignmentGradeRecordBean.java
+gradebook/trunk/app/ui/src/java/org/sakaiproject/tool/gradebook/ui/helpers/beans/AssignmentGradeRecordCreator.java
+gradebook/trunk/app/ui/src/java/org/sakaiproject/tool/gradebook/ui/helpers/entity/GradebookEntryGradeEntityProvider.java
+gradebook/trunk/app/ui/src/java/org/sakaiproject/tool/gradebook/ui/helpers/params/GradeGradebookItemViewParams.java
+gradebook/trunk/app/ui/src/java/org/sakaiproject/tool/gradebook/ui/helpers/producers/GradeGradebookItemProducer.java
+gradebook/trunk/app/ui/src/webapp/content/templates/grade-gradebook-item.html
+gradebook/trunk/app/business/src/java/org/sakaiproject/tool/gradebook/business/GradebookManager.java
+gradebook/trunk/app/business/src/java/org/sakaiproject/tool/gradebook/business/impl/GradebookManagerHibernateImpl.java
+gradebook/trunk/app/ui/pom.xml
+gradebook/trunk/app/ui/src/java/org/sakaiproject/tool/gradebook/ui/helpers/beans/GradebookItemBean.java
+gradebook/trunk/app/ui/src/java/org/sakaiproject/tool/gradebook/ui/helpers/entity/GradebookEntryEntityProvider.java
+gradebook/trunk/app/ui/src/java/org/sakaiproject/tool/gradebook/ui/helpers/producers/AddGradebookItemProducer.java
+gradebook/trunk/app/ui/src/webapp/WEB-INF/applicationContext.xml
+gradebook/trunk/app/ui/src/webapp/WEB-INF/bundle/messages.properties
+gradebook/trunk/app/ui/src/webapp/WEB-INF/requestContext.xml
+[sakai] svn commit: r39758 - in gradebook/trunk: app/business/src/java/org/sakaiproject/tool/gradebook/business/impl service/api/src/java/org/sakaiproject/service/gradebook/shared service/impl/src/java/org/sakaiproject/component/gradebook
+gradebook/trunk/app/business/src/java/org/sakaiproject/tool/gradebook/business/impl/GradebookManagerHibernateImpl.java
+gradebook/trunk/service/api/src/java/org/sakaiproject/service/gradebook/shared/GradebookService.java
+gradebook/trunk/service/impl/src/java/org/sakaiproject/component/gradebook/GradebookServiceHibernateImpl.java
+[sakai] svn commit: r39743 - gradebook/branches/oncourse_2-4-2/app/ui/src/java/org/sakaiproject/tool/gradebook/ui
+gradebook/branches/oncourse_2-4-2/app/ui/src/java/org/sakaiproject/tool/gradebook/ui/RosterBean.java
+svn merge -c 39403 https://source.sakaiproject.org/svn/gradebook/trunk
+U    app/ui/src/java/org/sakaiproject/tool/gradebook/ui/RosterBean.java
+svn log -r 39403 https://source.sakaiproject.org/svn/gradebook/trunk
+[sakai] svn commit: r39742 - gradebook/branches/oncourse_2-4-2/app/ui/src/java/org/sakaiproject/tool/gradebook/ui
+gradebook/branches/oncourse_2-4-2/app/ui/src/java/org/sakaiproject/tool/gradebook/ui/RosterBean.java
+svn merge -c 35014 https://source.sakaiproject.org/svn/gradebook/trunk
+U    app/ui/src/java/org/sakaiproject/tool/gradebook/ui/RosterBean.java
+svn log -r 35014 https://source.sakaiproject.org/svn/gradebook/trunk
+
+--- Problem 11: Sorted unique Cyrus versions ---
+v2.2.12
+v2.3.8
+
+--- Problem 12: Sorted unique SMTP IDs ---
+Sorted numerically: 6, 25, 32, 38, 120, 153, 236, 246, 272, 385, 483, 554, 575, 585, 611, 622, 690, 697, 710, 754, 899, 906, 917, 960, 966, 1006
+Sorted lexicographically: 1006, 120, 153, 236, 246, 25, 272, 32, 38, 385, 483, 554, 575, 585, 6, 611, 622, 690, 697, 710, 754, 899, 906, 917, 960, 966
+6
+25
+32
+38
+120
+153
+236
+246
+272
+385
+483
+554
+575
+585
+611
+622
+690
+697
+710
+754
+899
+906
+917
+960
+966
+1006
+
+--- Problem 13: Sorted unique Message-IDs ---
+200801032122.m03LMFo4005148
+200801032127.m03LRUqH005177
+200801032133.m03LX3gG005191
+200801032205.m03M5Ea7005273
+200801032216.m03MGhDa005292
+200801040023.m040NpCc005473
+200801040905.m0495rWB006420
+200801040932.m049W2i5006493
+200801040947.m049lUxo006517
+200801041106.m04B6lK3006677
+200801041200.m04C0gfK006793
+200801041403.m04E3psW006926
+200801041502.m04F21Jo007031
+200801041515.m04FFv42007050
+200801041537.m04Fb6Ci007092
+200801041608.m04G8d7w007184
+200801041609.m04G9EuX007197
+200801041610.m04GA5KP007209
+200801041611.m04GB1Lb007221
+200801041633.m04GX6eG007292
+200801041635.m04GZQGZ007313
+200801041948.m04JmdwO007705
+200801042001.m04K1cO0007738
+200801042044.m04Kiem3007881
+200801042109.m04L92hb007923
+200801042308.m04N8v6O008125
+200801051412.m05ECIaH010327
+
+--- Problem 14: Sorted unique recipient domain names (To:) ---
+collab.sakaiproject.org
+
+--- Problem 15: Number of lines containing 'java' per email ---
+Counts per email: [3, 2, 0, 3, 3, 11, 5, 3, 0, 0, 2, 0, 4, 2, 14, 12, 6, 3, 0, 0, 2, 0, 0, 2, 0, 3, 3]
+Subject: [sakai] svn commit: r39772 - content/branches/sakai_2-5-x/content-impl/impl/src/java/org/sakaiproject/content/impl
+content/branches/sakai_2-5-x/content-impl/impl/src/java/org/sakaiproject/content/impl/ContentServiceSqlOracle.java
+content/branches/sakai_2-5-x/content-impl/impl/src/java/org/sakaiproject/content/impl/DbContentService.java
+Subject: [sakai] svn commit: r39771 - in bspace/site-manage/sakai_2-4-x/site-manage-tool/tool/src: bundle java/org/sakaiproject/site/tool
+bspace/site-manage/sakai_2-4-x/site-manage-tool/tool/src/java/org/sakaiproject/site/tool/SiteAction.java
+Subject: [sakai] svn commit: r39769 - in gradebook/trunk/app/ui/src: java/org/sakaiproject/tool/gradebook/ui/helpers/beans java/org/sakaiproject/tool/gradebook/ui/helpers/producers webapp/WEB-INF webapp/WEB-INF/bundle
+gradebook/trunk/app/ui/src/java/org/sakaiproject/tool/gradebook/ui/helpers/beans/AssignmentGradeRecordBean.java
+gradebook/trunk/app/ui/src/java/org/sakaiproject/tool/gradebook/ui/helpers/producers/GradeGradebookItemProducer.java
+Subject: [sakai] svn commit: r39766 - site-manage/branches/sakai_2-4-x/site-manage-tool/tool/src/java/org/sakaiproject/site/tool
+site-manage/branches/sakai_2-4-x/site-manage-tool/tool/src/java/org/sakaiproject/site/tool/SiteAction.java
+MODIFY /site-manage/trunk/site-manage-tool/tool/src/java/org/sakaiproject/site/tool/SiteAction.java 
+Subject: [sakai] svn commit: r39765 - in gradebook/trunk/app: business/src/java/org/sakaiproject/tool/gradebook/business business/src/java/org/sakaiproject/tool/gradebook/business/impl ui ui/src/java/org/sakaiproject/tool/gradebook/ui/helpers/beans ui/src/java/org/sakaiproject/tool/gradebook/ui/helpers/entity ui/src/java/org/sakaiproject/tool/gradebook/ui/helpers/params ui/src/java/org/sakaiproject/tool/gradebook/ui/helpers/producers ui/src/webapp/WEB-INF ui/src/webapp/WEB-INF/bundle ui/src/webapp/content/templates
+gradebook/trunk/app/ui/src/java/org/sakaiproject/tool/gradebook/ui/helpers/beans/AssignmentGradeRecordBean.java
+gradebook/trunk/app/ui/src/java/org/sakaiproject/tool/gradebook/ui/helpers/beans/AssignmentGradeRecordCreator.java
+gradebook/trunk/app/ui/src/java/org/sakaiproject/tool/gradebook/ui/helpers/entity/GradebookEntryGradeEntityProvider.java
+gradebook/trunk/app/ui/src/java/org/sakaiproject/tool/gradebook/ui/helpers/params/GradeGradebookItemViewParams.java
+gradebook/trunk/app/ui/src/java/org/sakaiproject/tool/gradebook/ui/helpers/producers/GradeGradebookItemProducer.java
+gradebook/trunk/app/business/src/java/org/sakaiproject/tool/gradebook/business/GradebookManager.java
+gradebook/trunk/app/business/src/java/org/sakaiproject/tool/gradebook/business/impl/GradebookManagerHibernateImpl.java
+gradebook/trunk/app/ui/src/java/org/sakaiproject/tool/gradebook/ui/helpers/beans/GradebookItemBean.java
+gradebook/trunk/app/ui/src/java/org/sakaiproject/tool/gradebook/ui/helpers/entity/GradebookEntryEntityProvider.java
+gradebook/trunk/app/ui/src/java/org/sakaiproject/tool/gradebook/ui/helpers/producers/AddGradebookItemProducer.java
+Subject: [sakai] svn commit: r39764 - in msgcntr/trunk/messageforums-app/src/java/org/sakaiproject/tool/messageforums: . ui
+msgcntr/trunk/messageforums-app/src/java/org/sakaiproject/tool/messageforums/PrivateMessagesTool.java
+msgcntr/trunk/messageforums-app/src/java/org/sakaiproject/tool/messageforums/ui/PrivateMessageDecoratedBean.java
+U    messageforums-app/src/java/org/sakaiproject/tool/messageforums/PrivateMessagesTool.java
+U    messageforums-app/src/java/org/sakaiproject/tool/messageforums/ui/PrivateMessageDecoratedBean.java
+Subject: [sakai] svn commit: r39763 - in msgcntr/trunk: messageforums-api/src/bundle/org/sakaiproject/api/app/messagecenter/bundle messageforums-app/src/java/org/sakaiproject/tool/messageforums
+msgcntr/trunk/messageforums-app/src/java/org/sakaiproject/tool/messageforums/PrivateMessagesTool.java
+U    messageforums-app/src/java/org/sakaiproject/tool/messageforums/PrivateMessagesTool.java
+Subject: [sakai] svn commit: r39760 - in site-manage/trunk/site-manage-tool/tool/src: java/org/sakaiproject/site/tool webapp/vm/sitesetup
+site-manage/trunk/site-manage-tool/tool/src/java/org/sakaiproject/site/tool/SiteAction.java
+Subject: [sakai] svn commit: r39758 - in gradebook/trunk: app/business/src/java/org/sakaiproject/tool/gradebook/business/impl service/api/src/java/org/sakaiproject/service/gradebook/shared service/impl/src/java/org/sakaiproject/component/gradebook
+gradebook/trunk/app/business/src/java/org/sakaiproject/tool/gradebook/business/impl/GradebookManagerHibernateImpl.java
+gradebook/trunk/service/api/src/java/org/sakaiproject/service/gradebook/shared/GradebookService.java
+gradebook/trunk/service/impl/src/java/org/sakaiproject/component/gradebook/GradebookServiceHibernateImpl.java
+Subject: [sakai] svn commit: r39757 - in assignment/trunk: assignment-impl/impl/src/java/org/sakaiproject/assignment/impl assignment-tool/tool/src/webapp/vm/assignment
+assignment/trunk/assignment-impl/impl/src/java/org/sakaiproject/assignment/impl/BaseAssignmentService.java
+Subject: [sakai] svn commit: r39756 - in component/branches/SAK-12166/component-api/component/src/java/org/sakaiproject/component: impl impl/spring/support impl/spring/support/dynamic impl/support util
+component/branches/SAK-12166/component-api/component/src/java/org/sakaiproject/component/impl/spring/support/dynamic/
+component/branches/SAK-12166/component-api/component/src/java/org/sakaiproject/component/impl/spring/support/dynamic/DynamicComponentManager.java
+component/branches/SAK-12166/component-api/component/src/java/org/sakaiproject/component/impl/support/
+component/branches/SAK-12166/component-api/component/src/java/org/sakaiproject/component/impl/support/DynamicComponentRecord.java
+component/branches/SAK-12166/component-api/component/src/java/org/sakaiproject/component/impl/support/DynamicJARManager.java
+component/branches/SAK-12166/component-api/component/src/java/org/sakaiproject/component/impl/support/JARRecord.java
+component/branches/SAK-12166/component-api/component/src/java/org/sakaiproject/component/util/ByteToCharBase64.java
+component/branches/SAK-12166/component-api/component/src/java/org/sakaiproject/component/util/FileUtil.java
+component/branches/SAK-12166/component-api/component/src/java/org/sakaiproject/component/util/RecordFileIO.java
+component/branches/SAK-12166/component-api/component/src/java/org/sakaiproject/component/util/RecordReader.java
+component/branches/SAK-12166/component-api/component/src/java/org/sakaiproject/component/util/RecordWriter.java
+component/branches/SAK-12166/component-api/component/src/java/org/sakaiproject/component/util/StreamDigestor.java
+component/branches/SAK-12166/component-api/component/src/java/org/sakaiproject/component/impl/spring/support/ComponentsLoaderImpl.java
+Subject: [sakai] svn commit: r39755 - in sam/branches/SAK-12065: samigo-api/src/java/org/sakaiproject/tool/assessment/shared/api/grading samigo-app/src/java/org/sakaiproject/tool/assessment/ui/bean/evaluation samigo-app/src/java/org/sakaiproject/tool/assessment/ui/listener/evaluation samigo-services/src/java/org/sakaiproject/tool/assessment/facade samigo-services/src/java/org/sakaiproject/tool/assessment/integration/helper/ifc samigo-services/src/java/org/sakaiproject/tool/assessment/integration/helper/integrated samigo-services/src/java/org/sakaiproject/tool/assessment/integration/helper/standalone samigo-services/src/java/org/sakaiproject/tool/assessment/shared/impl/grading
+sam/branches/SAK-12065/samigo-api/src/java/org/sakaiproject/tool/assessment/shared/api/grading/GradingSectionAwareServiceAPI.java
+sam/branches/SAK-12065/samigo-app/src/java/org/sakaiproject/tool/assessment/ui/bean/evaluation/QuestionScoresBean.java
+sam/branches/SAK-12065/samigo-app/src/java/org/sakaiproject/tool/assessment/ui/bean/evaluation/SubmissionStatusBean.java
+sam/branches/SAK-12065/samigo-app/src/java/org/sakaiproject/tool/assessment/ui/bean/evaluation/TotalScoresBean.java
+sam/branches/SAK-12065/samigo-app/src/java/org/sakaiproject/tool/assessment/ui/listener/evaluation/SubmissionStatusListener.java
+sam/branches/SAK-12065/samigo-services/src/java/org/sakaiproject/tool/assessment/facade/PublishedAssessmentFacadeQueries.java
+sam/branches/SAK-12065/samigo-services/src/java/org/sakaiproject/tool/assessment/facade/PublishedAssessmentFacadeQueriesAPI.java
+sam/branches/SAK-12065/samigo-services/src/java/org/sakaiproject/tool/assessment/integration/helper/ifc/SectionAwareServiceHelper.java
+sam/branches/SAK-12065/samigo-services/src/java/org/sakaiproject/tool/assessment/integration/helper/integrated/SectionAwareServiceHelperImpl.java
+sam/branches/SAK-12065/samigo-services/src/java/org/sakaiproject/tool/assessment/integration/helper/standalone/SectionAwareServiceHelperImpl.java
+sam/branches/SAK-12065/samigo-services/src/java/org/sakaiproject/tool/assessment/shared/impl/grading/GradingSectionAwareServiceImpl.java
+Subject: [sakai] svn commit: r39754 - in polls/branches/sakai_2-5-x: . tool tool/src/java/org/sakaiproject/poll/tool tool/src/java/org/sakaiproject/poll/tool/evolvers tool/src/webapp/WEB-INF
+polls/branches/sakai_2-5-x/tool/src/java/org/sakaiproject/poll/tool/evolvers/
+polls/branches/sakai_2-5-x/tool/src/java/org/sakaiproject/poll/tool/evolvers/SakaiFCKTextEvolver.java
+polls/branches/sakai_2-5-x/tool/src/java/org/sakaiproject/poll/tool/evolvers/SakaiFCKTextEvolver.java
+A    polls/tool/src/java/org/sakaiproject/poll/tool/evolvers
+A    polls/tool/src/java/org/sakaiproject/poll/tool/evolvers/SakaiFCKTextEvolver.java
+Subject: [sakai] svn commit: r39753 - in polls/trunk: . tool tool/src/java/org/sakaiproject/poll/tool tool/src/java/org/sakaiproject/poll/tool/evolvers tool/src/webapp/WEB-INF
+polls/trunk/tool/src/java/org/sakaiproject/poll/tool/evolvers/
+polls/trunk/tool/src/java/org/sakaiproject/poll/tool/evolvers/SakaiFCKTextEvolver.java
+Subject: [sakai] svn commit: r39750 - event/branches/SAK-6216/event-util/util/src/java/org/sakaiproject/util
+event/branches/SAK-6216/event-util/util/src/java/org/sakaiproject/util/EmailNotification.java
+Subject: [sakai] svn commit: r39745 - providers/trunk/cm/cm-authz-provider/src/java/org/sakaiproject/coursemanagement/impl/provider
+providers/trunk/cm/cm-authz-provider/src/java/org/sakaiproject/coursemanagement/impl/provider/CourseManagementGroupProvider.java
+Subject: [sakai] svn commit: r39743 - gradebook/branches/oncourse_2-4-2/app/ui/src/java/org/sakaiproject/tool/gradebook/ui
+gradebook/branches/oncourse_2-4-2/app/ui/src/java/org/sakaiproject/tool/gradebook/ui/RosterBean.java
+U    app/ui/src/java/org/sakaiproject/tool/gradebook/ui/RosterBean.java
+Subject: [sakai] svn commit: r39742 - gradebook/branches/oncourse_2-4-2/app/ui/src/java/org/sakaiproject/tool/gradebook/ui
+gradebook/branches/oncourse_2-4-2/app/ui/src/java/org/sakaiproject/tool/gradebook/ui/RosterBean.java
+U    app/ui/src/java/org/sakaiproject/tool/gradebook/ui/RosterBean.java
+
+--- Problem 16: Sorted unique time values (HH:MM:SS) ---
+00:25:00
+00:35:43
+00:36:06
+04:05:43
+04:05:53
+04:05:54
+04:07:29
+04:07:32
+04:07:34
+04:31:35
+04:32:02
+04:32:03
+04:33:35
+04:33:42
+04:33:44
+04:47:16
+04:47:30
+04:49:03
+04:49:06
+04:49:08
+06:05:51
+06:06:47
+06:08:23
+06:08:26
+06:08:27
+07:00:10
+07:00:42
+07:02:27
+07:02:31
+07:02:32
+09:02:54
+09:03:51
+09:03:52
+09:05:26
+09:05:30
+09:05:31
+09:07:04
+09:07:19
+09:12:07
+09:12:18
+09:12:19
+09:14:10
+09:14:15
+09:14:16
+09:33:10
+09:33:13
+09:33:27
+09:48:36
+09:48:40
+09:48:55
+10:01:40
+10:02:01
+10:04:05
+10:04:13
+10:04:14
+10:15:54
+10:15:57
+10:17:38
+10:17:42
+10:17:43
+10:37:04
+10:37:06
+10:38:37
+10:38:41
+10:38:42
+11:07:56
+11:07:58
+11:08:12
+11:08:38
+11:08:39
+11:09:12
+11:09:14
+11:09:15
+11:10:04
+11:10:05
+11:10:18
+11:10:21
+11:10:22
+11:10:56
+11:11:00
+11:11:01
+11:11:03
+11:11:34
+11:11:52
+11:12:30
+11:12:36
+11:12:37
+11:33:05
+11:33:06
+11:35:02
+11:35:06
+11:35:08
+11:35:25
+11:35:26
+11:37:09
+11:37:29
+11:37:30
+12:01:53
+12:02:11
+13:05:51
+14:05:03
+14:05:04
+14:05:26
+14:09:50
+14:10:05
+14:13:33
+14:48:37
+14:48:39
+14:48:40
+14:50:13
+14:50:17
+14:50:18
+14:54:46
+15:01:37
+15:01:38
+15:03:12
+15:03:15
+15:03:17
+15:03:18
+15:04:00
+15:17:08
+15:17:11
+15:17:34
+15:25:38
+15:37:21
+15:37:36
+15:38:17
+15:44:39
+15:44:40
+15:46:13
+15:46:23
+15:46:24
+16:09:01
+16:09:02
+16:09:50
+16:09:51
+16:10:11
+16:10:26
+16:10:27
+16:10:33
+16:10:38
+16:10:39
+16:10:53
+16:11:16
+16:11:18
+16:11:31
+16:12:12
+16:12:14
+16:12:27
+16:17:59
+16:22:14
+16:22:15
+16:23:44
+16:23:47
+16:23:48
+16:27:29
+16:27:30
+16:28:58
+16:29:06
+16:29:07
+16:33:02
+16:33:03
+16:34:01
+16:34:17
+16:34:36
+16:34:38
+16:34:39
+16:34:40
+16:36:37
+16:36:40
+16:37:07
+17:05:11
+17:05:14
+17:06:53
+17:06:59
+17:07:00
+17:11:08
+17:16:39
+17:16:43
+17:18:14
+17:18:22
+17:18:23
+18:08:50
+18:08:57
+18:10:31
+18:10:37
+18:10:48
+19:23:46
+19:23:51
+19:46:50
+19:47:10
+19:49:51
+19:51:15
+19:51:19
+19:51:20
+19:51:21
+20:02:46
+20:02:50
+20:03:09
+20:45:52
+20:45:56
+20:46:13
+21:10:14
+21:10:18
+21:10:31
+21:23:24
+21:23:38
+21:26:28
+21:28:38
+21:28:39
+21:28:52
+21:34:08
+21:34:12
+21:34:29
+21:40:33
+22:06:23
+22:06:34
+22:06:57
+22:17:52
+22:18:04
+22:18:19
+23:10:10
+23:10:33
+23:44:24
+
+--- Problem 17: Sorted unique recipient account names (To:) ---
+source
+
+--- Problem 18: Shortest line in mailbox.txt ---
+Shortest non-empty line (length 4): Log:
+Shortest line including blank lines (length 0): ''
